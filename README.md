@@ -58,12 +58,12 @@ ADB 工具箱      [███████░░░░░]  内测中
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=hai1995&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=39D353&icon_color=1F6FEB&text_color=C9D1D9&rank_icon=github" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hai1995&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=C9D1D9&langs_count=8" alt="langs" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com?user=hai1995&theme=tokyonight&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=C9D1D9&dates=8B949E" alt="streak" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/github/followers/hai1995?style=for-the-badge&labelColor=0D1117&color=39D353&logo=github&logoColor=E6EDF3" alt="followers" />
+<img src="https://img.shields.io/github/stars/hai1995/ADBDeviceCommander?style=for-the-badge&label=STARS&labelColor=0D1117&color=1F6FEB&logo=github&logoColor=E6EDF3" alt="stars" />
 
 </div>
 
