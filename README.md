@@ -1,16 +1,37 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**hai1995/hai1995** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 树懒先生 <sub>/ hai1995</sub>
 
-Here are some ideas to get you started:
+`前端` · `测试` · `全栈` · `车载`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> 移动速度 0.2 km/h，但从不走回头路。
+
+</div>
+
+---
+
+```text
+$ whoami
+树懒先生
+
+$ cat /etc/motd
+白天写前端，晚上测车机。
+代码可以重构，睡眠不能。
+
+$ ps aux | grep 在搞
+车载测试        ██████████░░   进行中
+ADB 工具箱      ███████░░░░░   内测中
+```
+
+## 最近在折腾
+
+**车载测试**
+车机、ECU、ADB 调试这些事。抓日志、跑诊断、复现偶现问题，把"有时候会"变成"每次都会"。
+
+**ADB 工具箱**
+一个给自己用的设备管理工具，批量安装、日志抓取、性能采集，能脚本化的绝不手点。
+
+```bash
+$ tail -f /dev/life
+[INFO] 慢慢来，比较快。
+```
